@@ -1,6 +1,7 @@
 [template]
 # 排除这些文件，不进行变量替换（直接原样复制）
 exclude = [
+    "cliff.toml",
     "**/*.lock",    # 使用通配符排除所有 .lock 文件
     "**/target/**", # 排除 target 目录及其内容
 ]
